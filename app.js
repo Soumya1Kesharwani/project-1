@@ -92,7 +92,29 @@ app.use((req,res,next)=>{
 //     });
 //     let registeredUser=await User.register(fakeUser,"helloworld");
 //     res.send(registeredUser);
-// })
+const initData = require("./init/data.js");
+const Listing = require("./models/listings.js");
+
+app.get("/seed-db", async (req, res) => {
+    try {
+        await Listing.deleteMany({});
+        let defaultUser = await User.findOne({});
+        if (!defaultUser) {
+            defaultUser = await User.register(
+                new User({ email: "admin@roamnest.com", username: "admin" }),
+                "admin123"
+            );
+        }
+        const listingsToInsert = initData.data.map((obj) => ({
+            ...obj,
+            owner: defaultUser._id,
+        }));
+        await Listing.insertMany(listingsToInsert);
+        res.send("<h1>Success!</h1><p>Successfully seeded " + listingsToInsert.length + " listings into your MongoDB Atlas cloud database!</p><p><a href='/listings'>Click here to view all listings</a></p>");
+    } catch (err) {
+        res.status(500).send("Error seeding DB: " + err.message);
+    }
+});
 
 app.use("/listings",listingRouter);
 app.use("/listings/:id/reviews",reviewRouter);
