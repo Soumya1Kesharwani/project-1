@@ -347,6 +347,258 @@ const sampleListings = [
     location: "Costa Rica",
     country: "Costa Rica",
   },
+  {
+    title: "Luxury Infinity Pool Villa in Santorini",
+    description:
+      "Perched high on the volcanic cliffs of Oia, this whitewashed luxury villa offers breathtaking caldera views, private infinity plunge pool, and Aegean sunsets.",
+    image: {
+      filename: "listingimage",
+      url: "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60",
+    },
+    price: 4200,
+    location: "Oia, Santorini",
+    country: "Greece",
+  },
+  {
+    title: "Glass Igloo Under Northern Lights",
+    description:
+      "Sleep under the arctic sky in a heated thermal glass igloo. Gaze at the Aurora Borealis from the comfort of your bed with snow-covered pine forests all around.",
+    image: {
+      filename: "listingimage",
+      url: "https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60",
+    },
+    price: 3800,
+    location: "Rovaniemi, Lapland",
+    country: "Finland",
+  },
+  {
+    title: "Traditional Houseboat on Kerala Backwaters",
+    description:
+      "Drift lazily along scenic canals, palm-fringed lagoons, and serene backwaters aboard an authentic handcrafted Kettuvallam with a private onboard chef.",
+    image: {
+      filename: "listingimage",
+      url: "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60",
+    },
+    price: 1900,
+    location: "Alleppey, Kerala",
+    country: "India",
+  },
+  {
+    title: "Historic Highlands Castle & Estate",
+    description:
+      "Live like Scottish royalty in a 16th-century stone castle surrounded by misty lochs, ancient gardens, roaring fireplaces, and centuries of rich history.",
+    image: {
+      filename: "listingimage",
+      url: "https://images.unsplash.com/photo-1585543805890-6051f7829f98?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60",
+    },
+    price: 5500,
+    location: "Inverness",
+    country: "United Kingdom",
+  },
+  {
+    title: "Geodesic Stargazing Dome in Zion Desert",
+    description:
+      "Immerse yourself in red rock canyon country. This climate-controlled geodesic dome features panoramic transparent ceilings for world-class stargazing.",
+    image: {
+      filename: "listingimage",
+      url: "https://images.unsplash.com/photo-1510312305653-8ed496efae75?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60",
+    },
+    price: 2300,
+    location: "Springdale, Utah",
+    country: "United States",
+  },
+  {
+    title: "Royal Heritage Haveli with Courtyard",
+    description:
+      "Immerse yourself in Rajput grandeur with ornate jharokhas, handcrafted frescoes, tranquil marble courtyards, and warm Rajasthani hospitality in the Pink City.",
+    image: {
+      filename: "listingimage",
+      url: "https://images.unsplash.com/photo-1599661046289-e31897846e41?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60",
+    },
+    price: 2800,
+    location: "Jaipur, Rajasthan",
+    country: "India",
+  },
+  {
+    title: "Cave Suite Overlooking Fairy Chimneys",
+    description:
+      "Carved directly into ancient volcanic rock, this luxury cave suite offers private terrace views of hot air balloons rising over Cappadocia's moonscape at dawn.",
+    image: {
+      filename: "listingimage",
+      url: "https://images.unsplash.com/photo-1608999383953-d61f5d9c1ace?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60",
+    },
+    price: 3100,
+    location: "Goreme, Cappadocia",
+    country: "Turkey",
+  },
+  {
+    title: "Luxury Safari Glamping Camp in Serengeti",
+    description:
+      "Experience the Great Migration in ultimate comfort. Elegantly appointed canvas tents with en-suite baths, gourmet dining, and guided sunrise game drives.",
+    image: {
+      filename: "listingimage",
+      url: "https://images.unsplash.com/photo-1516426122078-c23e76319801?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60",
+    },
+    price: 4600,
+    location: "Serengeti National Park",
+    country: "Tanzania",
+  },
+  {
+    title: "Romantic Canal House in Central Amsterdam",
+    description:
+      "Charming 17th-century brick canal house featuring high beamed ceilings, tall bay windows overlooking the waterways, and walking access to museums and cafes.",
+    image: {
+      filename: "listingimage",
+      url: "https://images.unsplash.com/photo-1512470876302-972faa2aa9a4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60",
+    },
+    price: 2400,
+    location: "Amsterdam",
+    country: "Netherlands",
+  },
+  {
+    title: "Overwater Bungalow with Lagoon Access",
+    description:
+      "Step directly from your private sun deck into crystal-clear turquoise waters. Features glass floor viewing panels and endless South Pacific horizon vistas.",
+    image: {
+      filename: "listingimage",
+      url: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60",
+    },
+    price: 6800,
+    location: "Bora Bora",
+    country: "French Polynesia",
+  },
+  {
+    title: "Scenic Alpine Chalet in Zermatt",
+    description:
+      "A quintessential Swiss timber chalet with awe-inspiring views of the iconic Matterhorn. Warm up by the stone fireplace after a day on world-class ski slopes.",
+    image: {
+      filename: "listingimage",
+      url: "https://images.unsplash.com/photo-1502784444187-359ac186c5bb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60",
+    },
+    price: 4900,
+    location: "Zermatt",
+    country: "Switzerland",
+  },
+  {
+    title: "Bamboo Eco Villa in Ubud Rice Terraces",
+    description:
+      "An open-air architectural marvel built entirely of sustainable bamboo, perched above lush river valleys and emerald rice paddies with a natural spring-fed pool.",
+    image: {
+      filename: "listingimage",
+      url: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60",
+    },
+    price: 1750,
+    location: "Ubud, Bali",
+    country: "Indonesia",
+  },
+  {
+    title: "Chic Eiffel Tower View Apartment",
+    description:
+      "Bright Parisian flat featuring Haussmannian crown moldings, wrought-iron balconies with unobstructed views of the Eiffel Tower, and classic parquet floors.",
+    image: {
+      filename: "listingimage",
+      url: "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60",
+    },
+    price: 3400,
+    location: "Paris",
+    country: "France",
+  },
+  {
+    title: "Modern Minimalist Townhouse in Shibuya",
+    description:
+      "Sleek Japanese contemporary home in the lively heart of Shibuya. Combines serene minimalist aesthetics, tatami tearoom, and smart home amenities.",
+    image: {
+      filename: "listingimage",
+      url: "https://images.unsplash.com/photo-1503899036084-c55cdd92da26?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60",
+    },
+    price: 2600,
+    location: "Tokyo",
+    country: "Japan",
+  },
+  {
+    title: "Charming Organic Vineyard Farmstay",
+    description:
+      "Surround yourself with fragrant lavender fields and ancient olive groves. Enjoy daily wine tastings, fresh artisan farm breakfasts, and peaceful countryside walks.",
+    image: {
+      filename: "listingimage",
+      url: "https://images.unsplash.com/photo-1500382017468-9049fed747ef?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60",
+    },
+    price: 2100,
+    location: "Provence",
+    country: "France",
+  },
+  {
+    title: "Desert Luxury Camp & Dune Resort",
+    description:
+      "Glamp under the Thar Desert stars surrounded by sweeping golden sand dunes. Enjoy folk music, Rajasthani thali feasts, and magical camel safari sunsets.",
+    image: {
+      filename: "listingimage",
+      url: "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60",
+    },
+    price: 2200,
+    location: "Jaisalmer, Rajasthan",
+    country: "India",
+  },
+  {
+    title: "Cozy Fjord-side Wooden Cabin",
+    description:
+      "Scandinavian wooden sanctuary right on the edge of the Norwegian fjords. Features a wood-fired sauna, panoramic glass front, and crystal-clear arctic waters.",
+    image: {
+      filename: "listingimage",
+      url: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60",
+    },
+    price: 2900,
+    location: "Tromsø",
+    country: "Norway",
+  },
+  {
+    title: "Lakeside Timber Lodge in Banff",
+    description:
+      "Stunning log lodge nestled along turquoise glacial lake waters in the Canadian Rockies. Hike right out your door or canoe across pristine mountain lakes.",
+    image: {
+      filename: "listingimage",
+      url: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60",
+    },
+    price: 3300,
+    location: "Banff, Alberta",
+    country: "Canada",
+  },
+  {
+    title: "Traditional Moroccan Riad with Plunge Pool",
+    description:
+      "An enchanting private riad in the historic Medina with intricate zellij tilework, orange tree courtyard, rooftop sun deck, and a cooling mosaic plunge pool.",
+    image: {
+      filename: "listingimage",
+      url: "https://images.unsplash.com/photo-1539037116277-4db20889f2d4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60",
+    },
+    price: 1850,
+    location: "Marrakech",
+    country: "Morocco",
+  },
+  {
+    title: "Himalayan Cedar Wood Mountain Cottage",
+    description:
+      "Breathe in crisp pine air from this rustic cedar cottage overlooking snow-capped Himalayan peaks, apple orchards, and winding mountain river valleys.",
+    image: {
+      filename: "listingimage",
+      url: "https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60",
+    },
+    price: 1400,
+    location: "Manali, Himachal Pradesh",
+    country: "India",
+  },
+  {
+    title: "Oceanfront Modern Condo on Bondi Beach",
+    description:
+      "Wake up to the sound of breaking Pacific waves in this modern beachside sanctuary. Walk straight onto the golden sand of Bondi with coastal cafes right downstairs.",
+    image: {
+      filename: "listingimage",
+      url: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60",
+    },
+    price: 3200,
+    location: "Sydney",
+    country: "Australia",
+  },
 ];
 
 module.exports = { data: sampleListings };

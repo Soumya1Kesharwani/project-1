@@ -1,4 +1,4 @@
-# 🌍 RoamNest
+# 🌍 WanderLust
 
 > A full-stack vacation rental web application inspired by Airbnb, where users can discover, create, and review unique stays around the world.
 
@@ -27,7 +27,7 @@
 
 ## 🌟 About the Project
 
-**RoamNest** is a responsive, full-stack travel and listing platform built following the **MVC (Model-View-Controller)** architectural pattern. 
+**WanderLust** is a responsive, full-stack travel and listing platform built following the **MVC (Model-View-Controller)** architectural pattern. 
 
 Whether someone wants to list a beachfront villa, a cozy mountain cabin, or find a place to stay on their next trip, WanderLust provides a seamless platform to:
 - Browse places with interactive filters and tax toggles.
@@ -194,7 +194,7 @@ The application uses three interrelated Mongoose schemas:
 
 ---
 
-## 📁 Folder Structure
+## 📁 Folder Structure 
 
 ```text
 project-1/
@@ -237,7 +237,7 @@ project-1/
 
 ## 🚀 Getting Started
 
-Follow these steps to set up and run  RoamNest on your local machine.
+Follow these steps to set up and run WanderLust on your local machine.
 
 ### Prerequisites
 Make sure you have installed:
@@ -324,7 +324,5 @@ http://localhost:8080/listings
 ## 📄 License & Acknowledgments
 
 This project was built for educational and portfolio purposes as a comprehensive demonstration of full-stack web development with Node.js, Express, and MongoDB.
-
-Live URL-https://project-1-tcab.onrender.com
 
 Feel free to star ⭐ the repository if you found this project helpful!
