@@ -1,12 +1,14 @@
 {
-  "engines":{
-    "node":"26.5.0"
+  "engines": {
+    "node": "26.5.0"
   },
   "name": "ph-1",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
   "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
